@@ -20,16 +20,16 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-simulator = ["qiskit-aer==0.18.2"]
+simulator = ["qiskit-aer==0.18.4"]
 qasm3 = ["qiskit-qasm3-import==0.6.0"]
 cli = ["qiskit-qasm3-import==0.6.0"]
-ibm = ["qiskit-ibm-runtime>=0.48,<0.52"]
+ibm = ["qiskit-ibm-runtime>=0.48,<0.53"]
 dev = [
   "pytest",
   "packaging>=23.2",
-  "qiskit-aer==0.18.2",
+  "qiskit-aer==0.18.4",
   "qiskit-qasm3-import==0.6.0",
-  "qiskit-ibm-runtime>=0.48,<0.52",
+  "qiskit-ibm-runtime>=0.48,<0.53",
 ]
 
 [project.scripts]
