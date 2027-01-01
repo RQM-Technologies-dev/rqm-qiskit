@@ -15,7 +15,7 @@ classifiers = [
 dependencies = [
   "qiskit>=2.5.1,<2.7",
   "rqm-core>=0.3.1,<0.4",
-  "rqm-entanglement>=0.2.3,<0.3",
+  "rqm-entanglement>=0.2.3,<0.4",
   "rqm-compiler>=0.3.8,<0.5",
 ]
 
@@ -23,13 +23,13 @@ dependencies = [
 simulator = ["qiskit-aer==0.18.4"]
 qasm3 = ["qiskit-qasm3-import==0.6.0"]
 cli = ["qiskit-qasm3-import==0.6.0"]
-ibm = ["qiskit-ibm-runtime>=0.48,<0.53"]
+ibm = ["qiskit-ibm-runtime>=0.48,<0.54"]
 dev = [
   "pytest",
   "packaging>=23.2",
   "qiskit-aer==0.18.4",
   "qiskit-qasm3-import==0.6.0",
-  "qiskit-ibm-runtime>=0.48,<0.53",
+  "qiskit-ibm-runtime>=0.48,<0.54",
 ]
 
 [project.scripts]
